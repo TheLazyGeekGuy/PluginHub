@@ -21,7 +21,7 @@
     {"name":"Monomodule","repository":"https://github.com/shnolk/monomodule"},
     {
       "name":"MS2000R Emulator",
-      "repository":"https://github.com/Tuth/ms2000r-emu",
+      "repository":"https://github.com/TheLazyGeekGuy/ms2000r-emu",
       "formats":["VST3","AU"],
       "build":{
         "enabled":true,
