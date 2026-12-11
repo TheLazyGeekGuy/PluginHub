@@ -1,78 +1,33 @@
 {
   "version": 1,
   "plugins": [
+    {"name":"VXT Emulator","repository":"https://github.com/zerosize-audio/vxt"},
+    {"name":"RipplerX","repository":"https://github.com/tiagolr/ripplerx"},
+    {"name":"GATE-12","repository":"https://github.com/tiagolr/gate12"},
+    {"name":"Surge XT","repository":"https://github.com/surge-synthesizer/releases-xt"},
+    {"name":"OB-Xf","repository":"https://github.com/surge-synthesizer/OB-Xf"},
+    {"name":"JV-880","repository":"https://github.com/giulioz/jv880_juce"},
+    {"name":"Smol Rack / RRV10","repository":"https://github.com/giulioz/smol-rack"},
+    {"name":"G1-Emu","repository":"https://github.com/animatek/G1-Emu"},
+    {"name":"Gearmulator MD/MM","repository":"https://github.com/joelanders/gearmulator-md-mm"},
+    {"name":"FSVR","repository":"https://github.com/musicastudio/FSVR"},
+    {"name":"Profligacy","repository":"https://github.com/joelanders/profligacy"},
+    {"name":"Wave Emulation","repository":"https://github.com/mo0kid/wave"},
+    {"name":"MonkSynth","repository":"https://github.com/JonET/monksynth"},
+    {"name":"Silver-K","repository":"https://github.com/temaniak/Silver-K"},
+    {"name":"S3000XL-VST","repository":"https://github.com/Tuth/S3000XL-VST"},
+    {"name":"ro-mono-303","repository":"https://github.com/lemus-dev/lemus","tag_filter":"ro-mono-303-"},
+    {"name":"Cineol-X 224","repository":"https://github.com/temaniak/cineolX"},
+    {"name":"Monomodule","repository":"https://github.com/shnolk/monomodule"},
     {
-      "name": "VXT Emulator",
-      "repository": "https://github.com/zerosize-audio/vxt"
-    },
-    {
-      "name": "RipplerX",
-      "repository": "https://github.com/tiagolr/ripplerx"
-    },
-    {
-      "name": "GATE-12",
-      "repository": "https://github.com/tiagolr/gate12"
-    },
-    {
-      "name": "Surge XT",
-      "repository": "https://github.com/surge-synthesizer/releases-xt"
-    },
-    {
-      "name": "OB-Xf",
-      "repository": "https://github.com/surge-synthesizer/OB-Xf"
-    },
-    {
-      "name": "JV-880",
-      "repository": "https://github.com/giulioz/jv880_juce"
-    },
-    {
-      "name": "Smol Rack / RRV10",
-      "repository": "https://github.com/giulioz/smol-rack"
-    },
-    {
-      "name": "G1-Emu",
-      "repository": "https://github.com/animatek/G1-Emu"
-    },
-    {
-      "name": "Gearmulator MD/MM",
-      "repository": "https://github.com/joelanders/gearmulator-md-mm"
-    },
-    {
-      "name": "FSVR",
-      "repository": "https://github.com/musicastudio/FSVR"
-    },
-    {
-      "name": "Profligacy",
-      "repository": "https://github.com/joelanders/profligacy"
-    },
-    {
-      "name": "Wave Emulation",
-      "repository": "https://github.com/mo0kid/wave"
-    },
-    {
-      "name": "MonkSynth",
-      "repository": "https://github.com/JonET/monksynth"
-    },
-    {
-      "name": "Silver-K",
-      "repository": "https://github.com/temaniak/Silver-K"
-    },
-    {
-      "name": "S3000XL-VST",
-      "repository": "https://github.com/Tuth/S3000XL-VST"
-    },
-    {
-      "name": "ro-mono-303",
-      "repository": "https://github.com/lemus-dev/lemus",
-      "tag_filter": "ro-mono-303-"
-    },
-    {
-      "name": "Cineol-X 224",
-      "repository": "https://github.com/temaniak/cineolX"
-    },
-    {
-      "name": "Monomodule",
-      "repository": "https://github.com/shnolk/monomodule"
+      "name":"MS2000R Emulator",
+      "repository":"https://github.com/Tuth/ms2000r-emu",
+      "formats":["VST3","AU"],
+      "build":{
+        "enabled":true,
+        "platforms":["macos"],
+        "command":"cmake -S . -B build_vst.nosync -G Ninja -DCMAKE_BUILD_TYPE=Release -DMS2K_BUILD_VST3=ON && cmake --build build_vst.nosync --target MS2000R_Shim MS2000R_AUShim"
+      }
     }
   ]
 }
