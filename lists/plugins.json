@@ -26,7 +26,7 @@
       "build":{
         "enabled":true,
         "platforms":["macos"],
-        "command":"mkdir -p cmake/compat && printf '%s\\n' '#pragma once' '#ifndef _ReturnAddress' '#define _ReturnAddress() __builtin_return_address(0)' '#endif' > cmake/compat/intrin.h && CXXFLAGS=\"-I$PWD/cmake/compat\" cmake -S . -B build_vst.nosync -G Ninja -DCMAKE_BUILD_TYPE=Release -DMS2K_BUILD_VST3=ON && cmake --build build_vst.nosync --target MS2000R_Shim MS2000R_AUShim"
+        "command":"mkdir -p /tmp/pluginhub-ms2000r-compat && printf '%s\\n' '#pragma once' '#ifndef _ReturnAddress' '#define _ReturnAddress() __builtin_return_address(0)' '#endif' > /tmp/pluginhub-ms2000r-compat/intrin.h && CXXFLAGS='-I/tmp/pluginhub-ms2000r-compat' cmake -S . -B build_vst.nosync -G Ninja -DCMAKE_BUILD_TYPE=Release -DMS2K_BUILD_VST3=ON && cmake --build build_vst.nosync --target MS2000R_Shim MS2000R_AUShim"
       }
     }
   ]
