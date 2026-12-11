@@ -26,7 +26,7 @@
       "build":{
         "enabled":true,
         "platforms":["macos"],
-        "command":"mkdir -p /tmp/pluginhub-ms2000r-compat && printf '%s\\n' '#pragma once' '#ifndef _ReturnAddress' '#define _ReturnAddress() __builtin_return_address(0)' '#endif' > /tmp/pluginhub-ms2000r-compat/intrin.h && CXXFLAGS='-I/tmp/pluginhub-ms2000r-compat' cmake -S . -B build_vst.nosync -G Ninja -DCMAKE_BUILD_TYPE=Release -DMS2K_BUILD_VST3=ON && cmake --build build_vst.nosync --target MS2000R_Shim MS2000R_AUShim"
+        "command":"mkdir -p /tmp/pluginhub-ms2000r-compat && printf '%s\\n' '#pragma once' '#ifndef _ReturnAddress' '#define _ReturnAddress() __builtin_return_address(0)' '#endif' > /tmp/pluginhub-ms2000r-compat/intrin.h && cp source/core/platform_compat.h /tmp/pluginhub-ms2000r-compat/platform_compat.h && export CPATH=/tmp/pluginhub-ms2000r-compat && cmake -S . -B /tmp/pluginhub-ms2000r-build -G Ninja -DCMAKE_BUILD_TYPE=Release -DMS2K_BUILD_VST3=ON && cmake --build /tmp/pluginhub-ms2000r-build --target MS2000R_Shim MS2000R_AUShim && mkdir -p build_vst.nosync/VST3_multi build_vst.nosync/AU_multi && cp -R /tmp/pluginhub-ms2000r-build/VST3_multi/MS2000R.vst3 build_vst.nosync/VST3_multi/ && cp -R /tmp/pluginhub-ms2000r-build/AU_multi/MS2000R.component build_vst.nosync/AU_multi/"
       }
     }
   ]
