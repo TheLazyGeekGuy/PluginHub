@@ -19,6 +19,8 @@
     {"name":"ro-mono-303","repository":"https://github.com/lemus-dev/lemus","tag_filter":"ro-mono-303-"},
     {"name":"Cineol-X 224","repository":"https://github.com/temaniak/cineolX"},
     {"name":"Monomodule","repository":"https://github.com/shnolk/monomodule"},
+    {"name":"FM-1 Emulator","repository":"https://github.com/joakimeriksson/fm1-emu"},
+    {"name":"Di-111","repository":"https://github.com/luginf/Di-111-synth"},
     {
       "name":"MS2000R Emulator",
       "repository":"https://github.com/TheLazyGeekGuy/ms2000r-emu",
